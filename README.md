@@ -4,7 +4,7 @@ End-to-end marketing analytics project: ETL, KPI framework, multi-touch attribut
 
 ![Dashboard preview](images/dashboard.png)
 
-**Live dashboard:**  
+**Live dashboard:** [View on Tableau Public](https://public.tableau.com/app/profile/sheetal.sharma2580/viz/marketing_roi_dashboard/MarketingROIDashboard)
 
 ## Business problem
 
@@ -13,7 +13,7 @@ An e-commerce company spends on 5 marketing channels (email, organic, paid socia
 ## Dataset
 
 Course-provided dataset (BITS School of Management × Masai School, Business Analytics program), covering July 2025 to January 2026:
-users (2,600), campaigns (40), daily ad spend (8,461 rows), sessions (~660k), orders (16,225), order items (40,456), products (240).
+users (2,600), campaigns (40), daily ad spend (8,461 rows), sessions (~660k), orders (16,225 raw; 16,193 after removing 32 duplicate records), order items (40,456), products (240).
 
 ## Approach
 
@@ -61,6 +61,9 @@ Python (Pandas, NumPy, scikit-learn, Matplotlib, Seaborn), Tableau
 ```
 
 ## How to run
+
+1. Download `sessions.csv` from [Google Drive](https://drive.google.com/file/d/1Icbw9hv_10_js57YEoxm4lIpmRzsAGwo/view?usp=sharing) (too large for GitHub) and place it in `Sheetal_Capstone_MarketingROI/data/`.
+2. Run:
 
 ```bash
 pip install -r requirements.txt
